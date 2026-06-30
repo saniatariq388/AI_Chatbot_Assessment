@@ -1,0 +1,38 @@
+# ==========================
+# Node.js / Next.js
+# ==========================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment Variables
+frontend/.env.local
+backend/.env
+
+# ==========================
+# Python
+# ==========================
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Misc
+# ==========================
+*.swp
